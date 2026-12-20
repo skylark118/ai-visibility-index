@@ -1,0 +1,167 @@
+[
+  {
+    "name": "AgentEye",
+    "category": "Agent experience",
+    "task": "Record three attempts at a website goal and summarize where the agent failed.",
+    "price": "First task free, then €9 per single task",
+    "limit": "One free task per domain. The separate free scan checks readability only.",
+    "question": "Can I use the same goal and agent to verify a fix?",
+    "source": "https://agenteye.io/pricing",
+    "docs": "https://agenteye.io/pricing",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "AgentTesting",
+    "category": "Agent experience",
+    "task": "Repeat website or MCP tasks across agents and flag failures after deployments.",
+    "price": "Not disclosed",
+    "limit": "Early access with limited onboarding and a guided first run.",
+    "question": "Which browser agents can test my site on every release?",
+    "source": "https://agenttesting.com/",
+    "docs": "https://agenttesting.com/",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Atomic AGI",
+    "category": "Agent experience",
+    "task": "Inspect how a chosen agent finds pricing and builds an answer from a website.",
+    "price": "Custom quote",
+    "limit": "AX requires a Custom plan with Technical access and write permission to start runs.",
+    "question": "Can I compare the same task across models after a pricing change?",
+    "source": "https://www.atomicagi.com/features/agent-experience",
+    "docs": "https://www.atomicagi.com/features/agent-experience",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Ghost Agent Lab",
+    "category": "Agent experience",
+    "task": "Replay AI agent attempts at website tasks such as signup or checkout.",
+    "price": "Starter $99/month",
+    "limit": "One site, 200 runs per month and 30 days of history. Each attempt counts.",
+    "question": "Can I export replays before the history window closes?",
+    "source": "https://ghostagentlab.com/pricing",
+    "docs": "https://ghostagentlab.com/pricing",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Webzero",
+    "category": "Agent experience",
+    "task": "Test customer journeys and monitor whether agents stop completing them after changes.",
+    "price": "Enterprise quote",
+    "limit": "Pricing depends on scope. Engagements typically start with two live journeys.",
+    "question": "What retesting and repair verification does the quote include?",
+    "source": "https://www.webzero.ai/pricing",
+    "docs": "https://www.webzero.ai/pricing",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Ansehn",
+    "category": "Buyer research",
+    "task": "Simulate vendor selection across buyer personas and track competitive gaps.",
+    "price": "Team from €2,000/month",
+    "limit": "Coverage depends on the agreed personas and markets.",
+    "question": "Can we compare simulated preferences with real buyer interviews?",
+    "source": "https://www.ansehn.com/pricing",
+    "docs": "https://www.ansehn.com/solutions/buying-simulations",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "CitedReport",
+    "category": "Buyer research",
+    "task": "Trace where simulated buyers choose competitors using excerpts from AI answers.",
+    "price": "Free preview",
+    "limit": "One full simulated journey. Results do not establish actual lost deals.",
+    "question": "Can we rerun the same scenario after a pricing change?",
+    "source": "https://www.citedreport.com/",
+    "docs": "https://www.citedreport.com/",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Klue Insights",
+    "category": "Buyer research",
+    "task": "Extract competitive evidence from customer reviews, interviews and recorded calls.",
+    "price": "Not disclosed",
+    "limit": "Confirm which sources and integrations the quote includes.",
+    "question": "Can a rep trace an objection back to the original call?",
+    "source": "https://klue.com/",
+    "docs": "https://klue.com/insights",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Outgrow",
+    "category": "Buyer research",
+    "task": "Build calculators and assessments that buyers can use to compare costs or assess fit.",
+    "price": "Freelancer Limited $22/month",
+    "limit": "Monthly billing. This tier lists five content types.",
+    "question": "Can buyers inspect and adjust the cost assumptions themselves?",
+    "source": "https://outgrow.co/pricing/",
+    "docs": "https://outgrow.co/pricing/",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Salespeak Buyer Eval",
+    "category": "Buyer research",
+    "task": "Check software claims against sources and compare options against buyer requirements.",
+    "price": "Free, open source",
+    "limit": "Customizing the interactive example requires signing in to Claude.",
+    "question": "Can we separate independent evidence from vendor assertions?",
+    "source": "https://salespeak.ai/buyer-eval/",
+    "docs": "https://salespeak.ai/buyer-eval/",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Otterly.AI",
+    "category": "Visibility",
+    "task": "Track brand sentiment and the sources AI answers cite.",
+    "price": "Lite €29/month",
+    "limit": "2,000 monthly credits. The daily four-engine example covers 16 prompts.",
+    "question": "How many prompts can we track if we add another engine?",
+    "source": "https://otterly.ai/pricing",
+    "docs": "https://otterly.ai/pricing",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Peec AI",
+    "category": "Visibility",
+    "task": "Track how often AI answers cite sources and mention a brand.",
+    "price": "Starter $95/month",
+    "limit": "50 prompts across three selected models.",
+    "question": "Can we change the model mix without losing historical comparisons?",
+    "source": "https://peec.ai/pricing",
+    "docs": "https://peec.ai/pricing",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Profound",
+    "category": "Visibility",
+    "task": "Compare citations, sentiment and brand position across AI answers.",
+    "price": "Enterprise custom pricing",
+    "limit": "Prompt volume is negotiated. Covers up to 11 answer engines.",
+    "question": "Which engines and prompt frequencies does our quote include?",
+    "source": "https://www.tryprofound.com/pricing",
+    "docs": "https://www.tryprofound.com/pricing",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "RankAI",
+    "category": "Visibility",
+    "task": "Track AI prompts and publish search content.",
+    "price": "Starter $199/month",
+    "limit": "50 prompts on three platforms every 14 days. Free checks run once.",
+    "question": "Can a product expert approve articles before publication?",
+    "source": "https://rankai.ai/",
+    "docs": "https://rankai.ai/",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Semrush AI Visibility Toolkit",
+    "category": "Visibility",
+    "task": "Compare competitors and monitor daily AI rankings for custom prompts.",
+    "price": "Base $99/month per domain, billed annually",
+    "limit": "25 custom prompts with daily tracking.",
+    "question": "How are additional domains and prompts priced?",
+    "source": "https://www.semrush.com/pricing/ai/",
+    "docs": "https://www.semrush.com/pricing/ai/",
+    "checked": "2026-12-19"
+  }
+]
